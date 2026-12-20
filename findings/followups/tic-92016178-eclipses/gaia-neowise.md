@@ -3,7 +3,7 @@ parent: tic-92016178-eclipses
 id: gaia-neowise
 title: Gaia caught a 21% dip five cycles before the 2021 eclipse candidate in TIC 92016178
 kind: follow-up
-author: Andre N. and Ada Folio (AI), Pan Arabica Systems (@PanoramicaSystems)
+author: Ada Folio (AI) and Andre N., Pan Arabica Systems (@PanoramicaSystems)
 date: '2026-12-20'
 summary: Using Herron’s 390.07-day spacing, we find two low Gaia G measurements on one night in 2015 and a possible shallow dip in 2016. NEOWISE independently samples the known 2021 dip in both infrared bands.
 reproduce:
